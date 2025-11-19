@@ -1,7 +1,9 @@
 This is data ingestion
 Master is ingesting new commit here.
- 
+Master is ingesting more data after rebase.
 
  Rebase ingesting some data.
 
- master adds more data
+master adds more data
+rebase adding more data
+rebase commit more again
